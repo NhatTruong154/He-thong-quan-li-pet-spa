@@ -1,0 +1,20 @@
+# ===== .NET =====
+bin/
+obj/
+
+# ===== Publish =====
+publish/
+*.exe
+
+# ===== Visual Studio =====
+.vs/
+*.user
+*.suo
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== OS =====
+Thumbs.db
+.DS_Store

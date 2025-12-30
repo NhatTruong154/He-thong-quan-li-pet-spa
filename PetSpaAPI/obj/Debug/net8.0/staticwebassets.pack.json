@@ -1,0 +1,281 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\avatars\\default.jpg",
+      "PackagePath": "staticwebassets\\images\\avatars\\default.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\5ba556cc-2389-479e-a4a1-789166529c27.png",
+      "PackagePath": "staticwebassets\\images\\products\\5ba556cc-2389-479e-a4a1-789166529c27.png"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\absorb-plus.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\absorb-plus.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\agile-litter-box.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\agile-litter-box.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\anf-6free.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\anf-6free.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\bio-milk.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\bio-milk.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\bioion.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\bioion.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\bioline-collar.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\bioline-collar.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\cat-nhat.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\cat-nhat.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\cat-tree-cactus.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\cat-tree-cactus.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\cat-wand.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\cat-wand.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\catnip.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\catnip.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\catsrang-adult.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\catsrang-adult.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\catsrang-kitten.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\catsrang-kitten.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\cature-tofu.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\cature-tofu.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\ciao-churu.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\ciao-churu.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\codos-6800.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\codos-6800.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\default.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\default.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\dele-clipper.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\dele-clipper.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\dentastix.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\dentastix.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\dono-female.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\dono-female.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\duck-muzzle.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\duck-muzzle.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\fay-puppy.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\fay-puppy.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\flexi-s.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\flexi-s.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\fluffy-bed.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\fluffy-bed.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\furminator-s.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\furminator-s.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\ganador-adult.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\ganador-adult.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\ganador-puppy.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\ganador-puppy.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\genki.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\genki.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\gigwi-ball.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\gigwi-ball.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\hipipet-shirt.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\hipipet-shirt.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\jerhigh-chicken.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\jerhigh-chicken.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\joyce-bloom.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\joyce-bloom.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\kong-classic.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\kong-classic.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\leather-collar.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\leather-collar.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\m-pets-carrier.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\m-pets-carrier.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\meo-delite.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\meo-delite.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\meo-seafood.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\meo-seafood.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\nexgard-xs.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\nexgard-xs.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\nutrience-subzero.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\nutrience-subzero.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\pedigree-beef.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\pedigree-beef.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\pedigree-chicken.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\pedigree-chicken.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\petkit-mini.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\petkit-mini.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\petkit-solo.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\petkit-solo.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\rc-babycat.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\rc-babycat.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\rc-hairball.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\rc-hairball.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\rc-indoor.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\rc-indoor.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\rc-mini-adult.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\rc-mini-adult.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\rc-mini-puppy.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\rc-mini-puppy.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\reflex-plus.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\reflex-plus.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\smartheart-gold.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\smartheart-gold.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\smartheart-power.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\smartheart-power.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\snappy-tom.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\snappy-tom.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\sos-blue.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\sos-blue.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\sos-white.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\sos-white.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\super-design-bowl.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\super-design-bowl.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\tropiclean-fresh.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\tropiclean-fresh.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\vina-cage.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\vina-cage.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\virbac-gel.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\virbac-gel.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\whiskas-junior.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\whiskas-junior.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\whiskas-ocean.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\whiskas-ocean.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\whiskas-pouch.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\whiskas-pouch.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\products\\zenith-dog.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\zenith-dog.jpg"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\service\\logo.png",
+      "PackagePath": "staticwebassets\\images\\service\\logo.png"
+    },
+    {
+      "Id": "D:\\B09_SourceCode\\PetSpaAPI\\wwwroot\\images\\service\\service.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\service.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.PetSpaAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.PetSpaAPI.props",
+      "PackagePath": "build\\PetSpaAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.PetSpaAPI.props",
+      "PackagePath": "buildMultiTargeting\\PetSpaAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.PetSpaAPI.props",
+      "PackagePath": "buildTransitive\\PetSpaAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
